@@ -26,8 +26,6 @@ Full-stack web developer and student focused on building clean, responsive inter
 **Cybersecurity & OSINT**
 
 ![OSINT](https://img.shields.io/badge/OSINT-Open_Source_Intelligence-000000?style=for-the-badge&logo=hackthebox&logoColor=white)
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kali-linux&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
 
 **AI & Tooling**
 
