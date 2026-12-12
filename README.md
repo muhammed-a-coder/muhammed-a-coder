@@ -1,39 +1,29 @@
-# 💫 About Me
-Full-stack web developer and student focused on building clean, responsive interfaces, robust backend APIs, and exploring Open-Source Intelligence (OSINT) alongside local AI integrations.
+<div align="center">
+  <img src="assets/banner.png" alt="Pixel art bookshelf with three shelves of colourful books and a hanging lamp" width="100%">
+</div>
 
-## 🌐 Connect with Me
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/WtJjXKnj)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/muhammed_azzouz)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:herosakiforwork@gmail.com)
+<h1 align="center">Muhammed Azzouz</h1>
 
----
+<p align="center">Self-taught web developer in Giza, Egypt. I build the whole thing myself: the interface, the backend, and the part that makes it work.</p>
 
-# 💻 Tech Stack & Experience
+<p align="center">What I am working toward: a fully funded computer science degree in Europe, and a living made from clients abroad.</p>
 
-**Frontend Development**
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
+  <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express">
+  <img src="https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white" alt="Firebase">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
+</p>
 
-![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+<!-- STATS:START -->
+| 51 | 62 | 11 | 4 |
+|:--:|:--:|:--:|:--:|
+| <sub>COMMITS</sub> | <sub>CONTRIBUTIONS</sub> | <sub>PUBLIC REPOS</sub> | <sub>STARS</sub> |
+<!-- STATS:END -->
 
-**Backend & Full-Stack**
-
-![NodeJS](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-%23404D59.svg?style=for-the-badge&logo=express&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-%23039BE5.svg?style=for-the-badge&logo=firebase&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-
-**Cybersecurity & OSINT**
-
-![OSINT](https://img.shields.io/badge/OSINT-Open_Source_Intelligence-000000?style=for-the-badge&logo=hackthebox&logoColor=white)
-
-**AI & Tooling**
-
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-
----
-
-[![](https://visitcount.itsvg.in/api?id=muhammed-a-coder&icon=0&color=0)](https://visitcount.itsvg.in)
+<p align="center"><sub>Commits and contributions cover the last 12 months. Stars and public repos are the current total. Updated automatically.</sub></p>
